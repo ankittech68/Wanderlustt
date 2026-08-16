@@ -58,7 +58,7 @@ src/
 ---
 ## ▶️ Running the Project Locally
 
-1. Clone repository - git clone https://github.com/ashwanikumar107/WanderLust.git
+1. Clone repository - git clone https://github.com/ankittech68/Wanderlustt.git
 
 2. Install dependencies - npm install
 
